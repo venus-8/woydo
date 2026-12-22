@@ -1,0 +1,219 @@
+{
+	"radio0": {
+		"up": true,
+		"pending": false,
+		"autostart": true,
+		"disabled": true,
+		"retry_setup_failed": false,
+		"config": {
+			"disabled": true,
+			"type": "mac80211",
+			"band": "2g",
+			"channel": "1",
+			"country": "ZZ",
+			"htmode": "EHT20",
+			"path": "soc/11300000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0",
+			"radio": 0
+		},
+		"interfaces": [
+			
+		],
+		"iwinfo": {
+			"noise": 0,
+			"channel": 44,
+			"country": "ZZ",
+			"phy": "phy0",
+			"txpower": 20,
+			"txpower_offset": 0,
+			"frequency": 5220,
+			"frequency_offset": 0,
+			"hwmodes": [
+				"b",
+				"g",
+				"n",
+				"ac",
+				"ax",
+				"be"
+			],
+			"hwmodes_text": "ac/ax/b/be/g/n",
+			"htmodes": [
+				"HT20",
+				"HT40",
+				"VHT20",
+				"VHT40",
+				"VHT80",
+				"VHT160",
+				"HE20",
+				"HE40",
+				"HE80",
+				"HE160",
+				"EHT20",
+				"EHT40",
+				"EHT80",
+				"EHT160"
+			],
+			"hardware": {
+				"id": [
+					5315,
+					31122,
+					5315,
+					31122
+				],
+				"name": "MediaTek MT7992E"
+			}
+		}
+	},
+	"radio1": {
+		"up": true,
+		"pending": false,
+		"autostart": true,
+		"disabled": false,
+		"retry_setup_failed": false,
+		"config": {
+			"disabled": false,
+			"type": "mac80211",
+			"band": "5g",
+			"channel": "44",
+			"country": "ZZ",
+			"htmode": "HE80",
+			"path": "soc/11300000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0",
+			"radio": 1,
+			"require_mode": "ac"
+		},
+		"interfaces": [
+			{
+				"section": "default_radio1",
+				"config": {
+					"network": [
+						"v6only"
+					],
+					"device": [
+						"radio1"
+					],
+					"mode": "ap",
+					"disabled": false,
+					"encryption": "sae",
+					"ssid": "wifi-a",
+					"radios": [
+						1
+					]
+				},
+				"ifname": "phy0.1-ap0",
+				"vlans": [
+					
+				],
+				"stations": [
+					
+				],
+				"iwinfo": {
+					"signal": -60,
+					"noise": -91,
+					"channel": 44,
+					"country": "ZZ",
+					"phy": "phy0",
+					"txpower": 20,
+					"txpower_offset": 0,
+					"frequency": 5220,
+					"frequency_offset": 0,
+					"hwmodes": [
+						"b",
+						"g",
+						"n",
+						"ac",
+						"ax",
+						"be"
+					],
+					"hwmodes_text": "ac/ax/b/be/g/n",
+					"htmodes": [
+						"HT20",
+						"HT40",
+						"VHT20",
+						"VHT40",
+						"VHT80",
+						"VHT160",
+						"HE20",
+						"HE40",
+						"HE80",
+						"HE160",
+						"EHT20",
+						"EHT40",
+						"EHT80",
+						"EHT160"
+					],
+					"hardware": {
+						"id": [
+							5315,
+							31122,
+							5315,
+							31122
+						],
+						"name": "MediaTek MT7992E"
+					},
+					"quality": 50,
+					"quality_max": 70,
+					"bitrate": 908200,
+					"mode": "Master",
+					"ssid": "wifi-a",
+					"bssid": "02:00:00:00:00:13",
+					"encryption": {
+						"enabled": true,
+						"wpa": [
+							3
+						],
+						"authentication": [
+							"sae"
+						],
+						"ciphers": [
+							"ccmp"
+						]
+					}
+				}
+			}
+		],
+		"iwinfo": {
+			"signal": -60,
+			"noise": -91,
+			"channel": 44,
+			"country": "ZZ",
+			"phy": "phy0",
+			"txpower": 20,
+			"txpower_offset": 0,
+			"frequency": 5220,
+			"frequency_offset": 0,
+			"hwmodes": [
+				"b",
+				"g",
+				"n",
+				"ac",
+				"ax",
+				"be"
+			],
+			"hwmodes_text": "ac/ax/b/be/g/n",
+			"htmodes": [
+				"HT20",
+				"HT40",
+				"VHT20",
+				"VHT40",
+				"VHT80",
+				"VHT160",
+				"HE20",
+				"HE40",
+				"HE80",
+				"HE160",
+				"EHT20",
+				"EHT40",
+				"EHT80",
+				"EHT160"
+			],
+			"hardware": {
+				"id": [
+					5315,
+					31122,
+					5315,
+					31122
+				],
+				"name": "MediaTek MT7992E"
+			}
+		}
+	}
+}

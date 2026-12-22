@@ -1,0 +1,1 @@
+{"wan":{"statistics":{"rx_bytes":1200000,"tx_bytes":830000}},"eth0":{"statistics":{"rx_bytes":1200000,"tx_bytes":830000}},"awg1":{"statistics":{"rx_bytes":44000,"tx_bytes":22000}},"nat64":{"statistics":{"rx_bytes":123456,"tx_bytes":654321}}}

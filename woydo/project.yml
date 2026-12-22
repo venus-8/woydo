@@ -1,0 +1,98 @@
+name: woydo
+options:
+  deploymentTarget:
+    iOS: "27.0"
+  developmentLanguage: en
+  createIntermediateGroups: true
+  # Writes Config/Version.xcconfig (version from git) before generating, stamps the inputs after.
+  # Run through bash so project generation also works without executable file permissions.
+  preGenCommand: bash ./scripts/project-generation.sh xcconfig
+  postGenCommand: bash ./scripts/project-generation.sh stamp
+# Version.xcconfig includes Base.xcconfig with neutral signing defaults.
+configFiles:
+  Debug: Config/Version.xcconfig
+  Release: Config/Version.xcconfig
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    TARGETED_DEVICE_FAMILY: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+targets:
+  woydo:
+    type: application
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: Sources
+        excludes:
+          - "Generated/Version.swift"
+      - path: Sources/Generated/Version.swift
+        optional: true
+        type: file
+      - path: Resources
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(WOYDO_BUNDLE_PREFIX).woydo
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_FILE: Info.plist
+        INFOPLIST_KEY_CFBundleDisplayName: Woydo
+        INFOPLIST_KEY_ITSAppUsesNonExemptEncryption: NO
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        INFOPLIST_KEY_UISupportedInterfaceOrientations: UIInterfaceOrientationPortrait
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.utilities
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+    preBuildScripts:
+      - name: "Verify Generated Project"
+        script: |
+          bash "${SRCROOT}/scripts/project-generation.sh" check
+        basedOnDependencyAnalysis: false
+      - name: "Generate Build Version"
+        outputFiles:
+          - $(SRCROOT)/Sources/Generated/Version.swift
+        script: |
+          #!/bin/sh
+          /bin/sh "${SRCROOT}/scripts/generate-git-revision.sh" "${SRCROOT}/Sources/Generated/Version.swift" woydoGitRevision "${SRCROOT}"
+        basedOnDependencyAnalysis: false
+  woydoTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: Tests
+    dependencies:
+      - target: woydo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(WOYDO_BUNDLE_PREFIX).woydoTests
+        GENERATE_INFOPLIST_FILE: YES
+  woydoUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    deploymentTarget: "27.0"
+    sources:
+      - path: UITests
+    dependencies:
+      - target: woydo
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: $(WOYDO_BUNDLE_PREFIX).woydoUITests
+        GENERATE_INFOPLIST_FILE: YES
+schemes:
+  woydo:
+    build:
+      targets:
+        woydo: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - woydoTests
+        - woydoUITests
+      testPlans:
+        - path: TestPlans/Core.xctestplan
+          defaultPlan: true
+        - path: TestPlans/SimulatorOnly.xctestplan
+        - path: TestPlans/DeviceOnly.xctestplan

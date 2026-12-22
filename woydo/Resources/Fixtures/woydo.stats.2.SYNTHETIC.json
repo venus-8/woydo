@@ -1,0 +1,1 @@
+{"ok":true,"now":1797500003,"cores":4,"cpu":{"user":120120,"nice":0,"system":45030,"idle":900850,"iowait":300,"irq":0,"softirq":2010,"steal":0},"conntrack":{"count":340,"max":62976},"temps":[{"zone":"cpu-thermal","celsius":52.5}]}

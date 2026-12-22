@@ -1,0 +1,390 @@
+{
+	"freq": 5220,
+	"clients": {
+		"02:00:00:00:00:06": {
+			"auth": true,
+			"assoc": true,
+			"authorized": true,
+			"preauth": false,
+			"wds": false,
+			"wmm": true,
+			"ht": true,
+			"vht": true,
+			"he": false,
+			"wps": false,
+			"mfp": true,
+			"mbo": false,
+			"rrm": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"extended_capabilities": [
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				64
+			],
+			"aid": 5,
+			"bytes": {
+				"rx": 17074714,
+				"tx": 2743993
+			},
+			"airtime": {
+				"rx": 558009,
+				"tx": 415543
+			},
+			"packets": {
+				"rx": 15779,
+				"tx": 5744
+			},
+			"rate": {
+				"rx": 78000000,
+				"tx": 86670000
+			},
+			"signal": -53,
+			"capabilities": {
+				"vht": {
+					"su_beamformee": true,
+					"mu_beamformee": false,
+					"mcs_map": {
+						"rx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						},
+						"tx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						}
+					}
+				}
+			}
+		},
+		"02:00:00:00:00:03": {
+			"auth": true,
+			"assoc": true,
+			"authorized": true,
+			"preauth": false,
+			"wds": false,
+			"wmm": true,
+			"ht": true,
+			"vht": true,
+			"he": true,
+			"wps": false,
+			"mfp": true,
+			"mbo": false,
+			"rrm": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"extended_capabilities": [
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				64
+			],
+			"aid": 4,
+			"bytes": {
+				"rx": 794809,
+				"tx": 2500503
+			},
+			"airtime": {
+				"rx": 625679,
+				"tx": 522420
+			},
+			"packets": {
+				"rx": 4815,
+				"tx": 2918
+			},
+			"rate": {
+				"rx": 120090000,
+				"tx": 120090000
+			},
+			"signal": -43,
+			"capabilities": {
+				"vht": {
+					"su_beamformee": true,
+					"mu_beamformee": false,
+					"mcs_map": {
+						"rx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						},
+						"tx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						}
+					}
+				}
+			}
+		},
+		"02:00:00:00:00:01": {
+			"auth": true,
+			"assoc": true,
+			"authorized": true,
+			"preauth": false,
+			"wds": false,
+			"wmm": true,
+			"ht": true,
+			"vht": true,
+			"he": true,
+			"wps": false,
+			"mfp": true,
+			"mbo": false,
+			"rrm": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"extended_capabilities": [
+				4,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				64
+			],
+			"aid": 2,
+			"bytes": {
+				"rx": 60262624,
+				"tx": 662372375
+			},
+			"airtime": {
+				"rx": 8807804,
+				"tx": 19585710
+			},
+			"packets": {
+				"rx": 151852,
+				"tx": 587748
+			},
+			"rate": {
+				"rx": 72060000,
+				"tx": 86480000
+			},
+			"signal": -69,
+			"capabilities": {
+				"vht": {
+					"su_beamformee": true,
+					"mu_beamformee": false,
+					"mcs_map": {
+						"rx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						},
+						"tx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						}
+					}
+				}
+			}
+		},
+		"02:00:00:00:00:04": {
+			"auth": true,
+			"assoc": true,
+			"authorized": true,
+			"preauth": false,
+			"wds": false,
+			"wmm": true,
+			"ht": true,
+			"vht": true,
+			"he": true,
+			"wps": false,
+			"mfp": true,
+			"mbo": false,
+			"rrm": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"extended_capabilities": [
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				64
+			],
+			"aid": 3,
+			"bytes": {
+				"rx": 2740695,
+				"tx": 14918933
+			},
+			"airtime": {
+				"rx": 1012237,
+				"tx": 1303506
+			},
+			"packets": {
+				"rx": 9472,
+				"tx": 15431
+			},
+			"rate": {
+				"rx": 72060000,
+				"tx": 64850000
+			},
+			"signal": -68,
+			"capabilities": {
+				"vht": {
+					"su_beamformee": true,
+					"mu_beamformee": false,
+					"mcs_map": {
+						"rx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						},
+						"tx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						}
+					}
+				}
+			}
+		},
+		"02:00:00:00:00:02": {
+			"auth": true,
+			"assoc": true,
+			"authorized": true,
+			"preauth": false,
+			"wds": false,
+			"wmm": true,
+			"ht": true,
+			"vht": true,
+			"he": true,
+			"wps": false,
+			"mfp": true,
+			"mbo": false,
+			"rrm": [
+				0,
+				0,
+				0,
+				0,
+				0
+			],
+			"extended_capabilities": [
+				4,
+				0,
+				0,
+				0,
+				0,
+				0,
+				0,
+				64
+			],
+			"aid": 1,
+			"bytes": {
+				"rx": 9373089,
+				"tx": 52187021
+			},
+			"airtime": {
+				"rx": 3598749,
+				"tx": 3711484
+			},
+			"packets": {
+				"rx": 36249,
+				"tx": 56685
+			},
+			"rate": {
+				"rx": 17200000,
+				"tx": 96070000
+			},
+			"signal": -72,
+			"capabilities": {
+				"vht": {
+					"su_beamformee": true,
+					"mu_beamformee": false,
+					"mcs_map": {
+						"rx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						},
+						"tx": {
+							"1ss": 9,
+							"2ss": 9,
+							"3ss": -1,
+							"4ss": -1,
+							"5ss": -1,
+							"6ss": -1,
+							"7ss": -1,
+							"8ss": -1
+						}
+					}
+				}
+			}
+		}
+	}
+}

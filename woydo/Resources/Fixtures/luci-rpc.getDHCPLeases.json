@@ -1,0 +1,13 @@
+{
+	"dhcp_leases": [
+		{
+			"expires": 38652,
+			"hostname": "desktop-2",
+			"macaddr": "02:00:00:00:00:07",
+			"ipaddr": "192.0.2.12"
+		}
+	],
+	"dhcp6_leases": [
+		
+	]
+}

@@ -1,0 +1,1 @@
+{"jsonrpc":"2.0","id":1,"result":[0,{"ubus_rpc_session":"0123456789abcdef0123456789abcdef","timeout":300,"expires":300,"acls":{"access-group":{"luci-base":["read","write"]},"ubus":{"system":["board","info"]}},"data":{"username":"root"}}]}
