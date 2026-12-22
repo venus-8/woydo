@@ -1,0 +1,1 @@
+{"ok":true,"tunnels":[{"id":"nl","kind":"awg","device":"awg1","iface":"awg_nl","mtu":1420,"addresses":["10.9.4.6/32","fd00:4:9:9::6/128"],"listen_port":51820,"obfuscation":true,"peers":[{"peer_id":"a1b2c3d4","endpoint":"198.51.100.7:51820","allowed_ips":["0.0.0.0/0","::/0"],"keepalive":60,"last_handshake_age":13,"rx_bytes":1000,"tx_bytes":2000}]}]}

@@ -1,0 +1,67 @@
+{
+	"radio0": {
+		"up": true,
+		"pending": false,
+		"autostart": true,
+		"disabled": true,
+		"retry_setup_failed": false,
+		"config": {
+			"disabled": true,
+			"type": "mac80211",
+			"band": "2g",
+			"channel": "1",
+			"country": "ZZ",
+			"htmode": "EHT20",
+			"path": "soc/11300000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0",
+			"radio": 0
+		},
+		"interfaces": [
+			
+		]
+	},
+	"radio1": {
+		"up": true,
+		"pending": false,
+		"autostart": true,
+		"disabled": false,
+		"retry_setup_failed": false,
+		"config": {
+			"disabled": false,
+			"type": "mac80211",
+			"band": "5g",
+			"channel": "44",
+			"country": "ZZ",
+			"htmode": "HE80",
+			"path": "soc/11300000.pcie/pci0000:00/0000:00:00.0/0000:01:00.0",
+			"radio": 1,
+			"require_mode": "ac"
+		},
+		"interfaces": [
+			{
+				"section": "default_radio1",
+				"config": {
+					"network": [
+						"v6only"
+					],
+					"device": [
+						"radio1"
+					],
+					"mode": "ap",
+					"disabled": false,
+					"encryption": "sae",
+					"ssid": "wifi-a",
+					"radios": [
+						1
+					]
+				},
+				"ifname": "phy0.1-ap0",
+				"vlans": [
+					
+				],
+				"stations": [
+					
+				]
+			}
+		]
+	}
+}

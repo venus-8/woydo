@@ -1,0 +1,8 @@
+{
+  "configurations" : [{ "id" : "A552F488-EBE7-4F07-9175-4A27310E2032", "name" : "Test Scheme Action", "options" : {} }],
+  "defaultOptions" : { "language" : "en", "region" : "US" },
+  "testTargets" : [
+    { "target" : { "containerPath" : "container:woydo.xcodeproj", "name" : "woydoUITests" }, "selectedTests" : [] }
+  ],
+  "version" : 1
+}

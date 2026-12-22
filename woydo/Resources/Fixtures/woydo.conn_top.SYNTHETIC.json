@@ -1,0 +1,1 @@
+{"ok":true,"truncated":false,"total":332,"unreplied":4,"by_proto":{"tcp":210,"udp":118,"icmp":4},"tcp_states":{"ESTABLISHED":150,"TIME_WAIT":40,"SYN_SENT":2},"top_src":[{"src":"192.0.2.10","count":88},{"src":"2001:db8::10","count":41}]}

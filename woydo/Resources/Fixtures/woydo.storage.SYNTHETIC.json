@@ -1,0 +1,1 @@
+{"ok":true,"mounts":[{"device":"/dev/sda1","mount":"/mnt/torrents","fstype":"ext4","ro":false,"usb":true,"vendor":"SYNTH","model":"Disk 3.0","total":125000000000,"used":52500000000,"avail":72500000000}]}

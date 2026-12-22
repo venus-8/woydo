@@ -1,0 +1,23 @@
+{
+  "configurations" : [
+    {
+      "id" : "E0C1A2B3-4D5E-6789-ABCD-EF0123456789",
+      "name" : "Test Scheme Action",
+      "options" : {}
+    }
+  ],
+  "defaultOptions" : {
+    "language" : "en",
+    "region" : "US"
+  },
+  "testTargets" : [
+    {
+      "target" : {
+        "containerPath" : "container:woydo.xcodeproj",
+        "name" : "woydoUITests"
+      },
+      "selectedTests" : [ "LoginAndMainScreensUITests", "MockOpenWRTUITests" ]
+    }
+  ],
+  "version" : 1
+}

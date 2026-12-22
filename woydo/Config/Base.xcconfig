@@ -1,0 +1,4 @@
+// Neutral defaults for local simulator builds.
+WOYDO_BUNDLE_PREFIX = org.example
+DEVELOPMENT_TEAM =
+CODE_SIGN_STYLE = Automatic

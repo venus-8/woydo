@@ -1,0 +1,66 @@
+{
+	"phy": "phy0",
+	"ssid": "wifi-a",
+	"bssid": "02:00:00:00:00:13",
+	"country": "ZZ",
+	"mode": "Master",
+	"channel": 44,
+	"center_chan1": 42,
+	"frequency": 5220,
+	"frequency_offset": 0,
+	"txpower": 20,
+	"txpower_offset": 0,
+	"quality": 50,
+	"quality_max": 70,
+	"signal": -60,
+	"noise": -91,
+	"bitrate": 927400,
+	"encryption": {
+		"enabled": true,
+		"wpa": [
+			3
+		],
+		"authentication": [
+			"sae"
+		],
+		"ciphers": [
+			"ccmp"
+		]
+	},
+	"htmodes": [
+		"HT20",
+		"HT40",
+		"VHT20",
+		"VHT40",
+		"VHT80",
+		"VHT160",
+		"HE20",
+		"HE40",
+		"HE80",
+		"HE160",
+		"EHT20",
+		"EHT40",
+		"EHT80",
+		"EHT160"
+	],
+	"hwmodes": [
+		"b",
+		"g",
+		"n",
+		"ac",
+		"ax",
+		"be"
+	],
+	"hwmodes_text": "ac/ax/b/be/g/n",
+	"hwmode": "ax",
+	"htmode": "HE80",
+	"hardware": {
+		"id": [
+			5315,
+			31122,
+			5315,
+			31122
+		],
+		"name": "MediaTek MT7992E"
+	}
+}
