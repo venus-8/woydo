@@ -86,5 +86,5 @@ If port 8080 or 8443 is taken, choose another one and change the matching URL.
 
 ## License
 
-MIT; see [LICENSE](LICENSE). Bundled fonts have their own OFL license notices
+MITNC-1.0; see [LICENSE](LICENSE). Bundled fonts have their own OFL license notices
 in `woydo/Resources/Fonts/`.
